@@ -11,12 +11,12 @@
   <table class="screenWidth border">
     <thead>
         <tr>
-            <th colspan="2">jsDev12241715</th>
+            <th colspan="2">jsDev12241740</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-          <img src="https://raw.githubusercontent.com/Sam-Change/JS_Dev/b8b93fcee43fe222d01ad1a5246983ade0a65fe9/image/cyuraumi1.png" width="414" height="170">
+          <img id="statusImage" src="https://raw.githubusercontent.com/Sam-Change/JS_Dev/b8b93fcee43fe222d01ad1a5246983ade0a65fe9/image/cyuraumi1.png" width="414" height="170">
         </tr>
         <tr>
             <td class="screenWidth20% border textFormat">rtAppdata取得結果</td>
@@ -85,13 +85,14 @@
         pageCount = 1;
       }
       else {
-        if (titleV === '預約查詢取消結果') {
-          pageCount = 4;
+        if (titleV === '交易結果Test') {
+          pageCount = 3;
         }
         else {
           pageCount = 2;
         }
       }
+      updateImage(pageCount);
 
       const packet_setNavBarData = {
         title: titleV,
@@ -397,6 +398,18 @@
           var action = JSON.stringify(packet_setKeepdataData);
           jstoapp.setKeepdata(action);
         }
+      }
+    }
+
+    function updateImage(status) {
+      const img = document.getElementById("statusImage");
+
+      if (status === 1) {
+        img.src = "https://raw.githubusercontent.com/Sam-Change/JS_Dev/b8b93fcee43fe222d01ad1a5246983ade0a65fe9/image/cyuraumi1.png";
+      } else if (status === 2) {
+        img.src = "https://raw.githubusercontent.com/Sam-Change/JS_Dev/2319d2f12526a597ccddb14ecaec4d54fb3e8f9a/image/towadako1.png";
+      } else {
+        img.src = "https://raw.githubusercontent.com/Sam-Change/JS_Dev/2319d2f12526a597ccddb14ecaec4d54fb3e8f9a/image/shinkansen1.png";
       }
     }
 
