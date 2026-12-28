@@ -11,7 +11,7 @@
   <table class="screenWidth border">
     <thead>
         <tr>
-            <th colspan="2">jsDev12241740</th>
+            <th colspan="2">jsDev12281050</th>
         </tr>
     </thead>
     <tbody>
@@ -140,11 +140,10 @@
       }
       else {
         if (jstoapp) {
-          jstoapp.packet_goPreview();
+          jstoapp.goPreview();
         }
       }
     }
-
 
     function onLoadingTest() {
       onLoading('Y','交易進行中請勿關閉畫面');
@@ -236,7 +235,7 @@
     }
 
     function goFunc() {
-      const inputValue = document.getElementById("funcInput").value || "100000"; // 預設值為100000
+      const inputValue = "340000";
       
       const packet_goFuncData = {
         "FuncNo": inputValue
